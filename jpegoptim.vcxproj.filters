@@ -13,6 +13,9 @@
     <ClCompile Include="src\jpegoptim\jpegmarker.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="src\jpegoptim\jpegmpf.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="src\jpegoptim\jpegoptim.c">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -20,6 +23,9 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="src\jpegoptim\misc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\jpegoptim\stripai.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
